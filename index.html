@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yugadi Habba dha Hardhika Shubhashayagalu Galu nan mudhu Akshi puta  ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- App manifest -->
+  <link rel="manifest" href="manifest.json">
+  <!-- App icon -->
+  <link rel="icon" type="image/png" href="icon-512.png">
+  <meta name="theme-color" content="#ffefba">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css?family=Baloo+Bhai+2:700&display=swap');
+    body {
+      margin: 0;
+      background: linear-gradient(160deg, #FFEFBA 0%, #ffffff 95%);
+      font-family: 'Baloo Bhai 2', 'Nunito', sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+    /* Decor: mango leaves & gudi */
+    .ugadi-decor {
+      position: absolute;
+      top: 0; left: 0; width: 100vw; height: 100px; z-index:9; text-align:center;
+      pointer-events: none;
+    }
+    .uga-leaves {
+      width: 80px; margin: 0 2px;
+      filter: drop-shadow(0 4px 2px #65A30D60);
+      transform: translateY(-4px) scale(1.05);
+    }
+    .gudi-img {
+      width: 55px; margin-left:10px; filter: drop-shadow(0 4px 6px #fbbf2480);
+      vertical-align:bottom;
+      transform: scale(1.03) translateY(9px);
+    }
+
+    .container {
+      display: flex; flex-direction: column; align-items: center;
+      min-height: 100vh; justify-content: center;
+      margin-top: 100px;
+      width:100vw;
+    }
+    .login-box, .main-content {
+      background: #fff;
+      border-radius: 30px;
+      box-shadow: 0 10px 42px #ffd85838, 0 1.5px 8px #feefcf70;
+      display: flex; flex-direction: column; align-items: center;
+      padding: 34px 18px 28px;
+      animation: popup 1.3s;
+      max-width: 350px;
+      width: 95vw;
+      margin-bottom: 26px;
+    }
+    @keyframes popup {
+      0% {opacity: 0;transform: scale(0.77);}
+      100%{opacity: 1;transform: scale(1);}
+    }
+    .sugarcane-real {
+      margin: 10px 0;
+      display: block;
+      width:90px;
+      height:90px;
+      border-radius: 18px;
+      object-fit:cover;
+      box-shadow:0 3px 12px #77cc1a55;
+    }
+    .heart-anim {
+      margin: 10px 0 17px;
+      width: 86px; height: 86px;
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    /* Realistic 3D Heart Animation with shadow/highlight */
+    .main-heart {
+      width: 84px; height: 82px;
+      filter: drop-shadow(0 6px 12px #ff477753);
+      animation: heartBeat 1.37s infinite cubic-bezier(0.445, 0.05, 0.55, 0.95);
+    }
+    @keyframes heartBeat {
+      0%, 100% {transform: scale(1);}
+      10% {transform: scale(1.13);}
+      25% {transform: scale(0.96);}
+      45% {transform: scale(1.15);}
+      70% {transform: scale(0.92);}
+    } 
+    /* Floating hearts */
+    .float-hearts span {
+      position: absolute;
+      left: 50%; 
+      top: 64%;
+      font-size: 2.2em;
+      opacity: 0.85;
+      pointer-events: none;
+     --color: #ff5eaf;
+      color: var(--color);
+      animation: floatHeart 5s linear forwards;
+      filter: drop-shadow(0 2px 14px #ffbef1ee);
+    }
+    @keyframes floatHeart {
+      0% { transform: translate(-50%, 0) scale(.8) rotate(-8deg); opacity: .86;}
+      50% {opacity: 1;}
+      100%{ transform: translate(-50%, -340px) scale(1.15) rotate(12deg); opacity:0; }
+    }
+
+    .login-title, .ugadi-title {
+      font-size: 2.2em; font-weight:900;
+      color: #ff2e63;
+      margin-bottom: 6px;
+      letter-spacing:0.026em;
+      text-shadow: 0 1px 10px #ffd3ec25, 0 1px 0px #fff3;
+    }
+    .input-style {
+      margin: 14px 0 18px;
+      padding: 12px 20px;
+      font-size: 1.1em;
+      border-radius: 16px;
+      border: 2px solid #ffb2a9;
+      outline: none;
+      font-family: 'Nunito',sans-serif;
+      transition: border .3s;
+      background: #fef6f6;
+      text-align:center;
+      width: 180px;
+    }
+    .input-style:focus { border-color:#ff49ae;}
+    .login-btn {
+      background: linear-gradient(108deg, #ffe885 40%, #fd70a5 100%);
+      color:#fff; padding: 12px 38px;
+      border: none; border-radius: 13px;
+      font-weight: bold; font-size: 1.09em;
+      cursor: pointer;
+      margin-bottom: 7px;
+      box-shadow: 0px 2px 9px #ff8c8c42;
+      transition:.22s;
+    }
+    .login-btn:hover { background: linear-gradient(108deg, #fcbeee 17%, #ffc127 100%);}
+    .main-content {display:none;}
+    .ugadi-title {
+      margin:0 0 10px 0;
+      font-size:2.1em;
+      color:#ffb20c;
+      font-weight: 900;
+      letter-spacing:0.021em;
+    }
+    .countdown {
+      font-size: 1.2em; font-weight:700; color: #785404;
+      margin: 17px 0;
+      background: #fffbeb;
+      border-radius: 14px;
+      padding: 8px 19px;
+      border: 1.5px solid #fbbf248c;
+      box-shadow: 0px 2px 10px #ffd89826;
+    }
+    .love-letter {
+      background:linear-gradient(110deg,#ffecf8 40%,#ffefba 100%);
+      padding: 28px 11px 18px 16px;
+      border-radius: 24px;
+      margin: 20px 0;
+      box-shadow: 0px 5px 31px #ffcffb41;
+      font-size: 1.09em;
+      max-width: 350px;
+      color: #b12a71;
+      text-align:left; line-height:1.68;
+      font-weight:570;
+      border:2px solid #fec8ea99;
+      position: relative;
+    }
+    .love-letter:before {
+      content: "";
+      background: url('https://pngimg.com/d/letter_PNG1880.png') center no-repeat;
+      background-size: 31px;
+      position: absolute;
+      right: 21px; top: 14px; width:31px;height:31px; opacity:.18;
+    }
+    /* Kannada in English look */
+    .lkannada {font-size:1.16em; font-weight:700; letter-spacing:0.02em;}
+    .lkannada-hr { display:block; margin:5px 0 6px 0; border:none; border-top: 1px solid #ddb6d2; }
+    .ugadi-wishes {
+      font-size: 1.14em; font-weight:700; color: #ff9701;
+      margin-top: 17px;
+      box-shadow: 0 2px 16px #ffd85829;
+      background: #fff8ee;
+      padding: 13px 25px;
+      border-radius: 13px;
+      text-align:center;
+      border:1px dashed #ffe08288;
+    }
+    .footer {
+      margin: 34px 0 0 0;
+      font-size:0.92em; color:#adadad; text-align:center;
+    }
+    /* Confetti (optional) */
+    .confetti {
+      pointer-events: none;
+      position: fixed; left:0; top:0; width:100vw; height:100vh; z-index: 5050;
+    }
+    /* Responsive */
+    @media(max-width:500px){
+      .login-title, .ugadi-title {font-size:1.3em;}
+      .love-letter { font-size:1em;}
+      .container{margin-top:110px;}
+      .login-box, .main-content{max-width:97vw;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Festive Mango Leaves, Gudi -->
+  <div class="ugadi-decor">
+    <img class="uga-leaves" src="">
+    <img class="uga-leaves" src="">
+    <img src="https://www.pngall.com/wp-content/uploads/11/Gudi-Padwa-PNG-Image.png" class="gudi-img">
+    <img class="uga-leaves" src="">
+    <img class="uga-leaves" src="">
+  </div>
+  <!-- Floating confetti canvas -->
+  <canvas class="confetti" id="confetti"></canvas>
+  <div class="container">
+    <div class="login-box" id="loginBox">
+      <div class="heart-anim">
+        <svg class="main-heart" viewBox="0 0 80 74">
+          <defs>
+            <radialGradient id="heartRadial" cx="66%" cy="38%" r="80%">
+              <stop offset="0%" stop-color="#fff2" />
+              <stop offset="48%" stop-color="#ff77c2" />
+              <stop offset="100%" stop-color="#ff2167" />
+            </radialGradient>
+          </defs>
+          <path d="M40,67 Q12,43 13,25 Q16,7 39,12 Q60,7 67,25 Q68,43 40,67Z"
+            fill="url(#heartRadial)" stroke="#ff1b52" stroke-width="4"/>
+          <!-- Glossy shine -->
+          <ellipse cx="36" cy="27" rx="10" ry="6" fill="#fff" opacity=".25" />
+        </svg>
+      </div>
+      <img src="image1.jpg" class="sugarcane-real" alt="Sugarcane" />
+      <div class="login-title">
+        yugadi Love for Akshi 💛<br>
+        <span style="font-size:0.73em;color:#5f9c2a"><i>Happy Yugadi 2026</i></span>
+      </div>
+      <input type="text" placeholder="Enter your name" class="input-style" id="yourName">
+      <button class="login-btn" onclick="showMain()">Open Wishes →</button>
+    </div>
+    <div class="main-content" id="mainContent">
+      <div class="ugadi-title">🌸 Yugadi Habba Shubhashayagalu Chinna 🌸</div>
+      <div class="heart-anim"><svg class="main-heart" viewBox="0 0 80 74">
+        <defs>
+          <radialGradient id="heartRadial2" cx="66%" cy="38%" r="80%">
+            <stop offset="0%" stop-color="#fff2" />
+            <stop offset="38%" stop-color="#ff77c2" />
+            <stop offset="100%" stop-color="#fd1b52" />
+          </radialGradient>
+        </defs>
+        <path d="M40,67 Q12,43 13,25 Q16,7 39,12 Q60,7 67,25 Q68,43 40,67Z"
+            fill="url(#heartRadial2)" stroke="#ff1b65" stroke-width="4"/>
+        <ellipse cx="36" cy="27" rx="10" ry="6" fill="#fff" opacity=".22" />
+      </svg></div>
+      <img src="image.jpg" class="sugarcane-real" style="width:65px;height:65px;" alt="Sugarcane" />
+      <div class="countdown" id="countdownTimer"></div>
+      <div class="love-letter">
+        <span class="lkannada">
+          " heyy nan mudhu bangari nin life alli Bevinathe ero yalla novu keta nenpgalna marthu 
+           bevinanthe ero santhosha kushi ane choose madko.<br>
+          " ahh yalla kahi mathe sihi visyadhali nan nin jothe yavlgu erthini ed nan promise.<br>
+          "Nin love nan heart alli hosa jevna hutside .<br>
+          Ee yugadi dina nina yala novu galnu bitu hosa varsha ke nan jothe kal edu .<br>
+          nange nambke ede e varsha nin yalla dream fullfill aguthe and mathe nan god jothe nu adne bedkolhini ede nan korike mathe yavathu nana bit hogbeda<br>
+          nina bitre nange yaru beda !"<br>
+        </span>
+        <hr class="lkannada-hr">
+        <span>
+          <i>Translation:</i><br>
+          <b>Your love blossoms a new life in my heart.<br>
+          On this Ugadi, I send heartfelt festival greetings in your name &mdash; wishing a year full of pride, happiness, and love!</b>
+        </span>
+        <hr class="lkannada-hr">
+        <span class="lkannada">Nan jeevanadalli nin obbale splecial person agirthiya.<br>
+        Ee hrudaya nindu, yavglu!</span><br>
+        <div style="text-align:right; font-weight:700; margin-top:2px;">
+          - Ninna AKSHU 💕
+        </div>
+      </div>
+      <div class="ugadi-wishes">
+        <b>
+          yugadi habba ke jasthi en kelala snana madi dress adru change madu!<br>
+          yudgadi habba antha  helodu <br>
+          Hosa kansu, hosa asse, hosa preeti mattu snehada habba.<br>
+          Sweet as the sugarcane and bright as the mango leaves,<br>
+          Yugadi wishes to my dearest Akshi! 🥰🎉
+        </b>
+      </div>
+      <div class="footer">
+        <small>Made with <span style="color:#ff77ac">❤️</span> sugarcane <span style="color:#71be2b">🌱</span> and Yugadi love for <b>Akshi</b>.<br>
+        Now install as app on your phone for magical wishes!</small>
+      </div>
+      <!-- Floating hearts -->
+      <div class="float-hearts" id="floatHearts"></div>
+    </div>
+  </div>
+  <script>
+    // Floating hearts
+    function makeHearts() {
+      const h = document.getElementById('floatHearts');
+      if (!h) return;
+      h.innerHTML = '';
+      for(let i=0; i<6; i++) {
+        let s = document.createElement('span');
+        s.innerHTML = "&#128151;";
+        s.style.left = (-70 + Math.random()*180) + "px";
+        s.style.setProperty('--color', (["#ff2e63","#ff77b2","#eb2e96","#ffb2d7","#ffaeaa"][Math.floor(Math.random()*5)]));
+        s.style.animationDelay = (i*0.7) + "s";
+        h.appendChild(s);
+      }
+    }
+    setInterval(makeHearts, 1200);
+    makeHearts();
+
+    // Countdown to Ugadi 2026 (April 8 2026)
+    function startCountdown() {
+      const ugadi = new Date('2026-04-08T00:00:00');
+      function upd() {
+        let now = new Date();
+        let d = ugadi - now;
+        let ds = Math.max(0, d);
+        const days = Math.floor(ds/(1000*60*60*24));
+        const hours = Math.floor((ds/(1000*60*60))%24);
+        const min = Math.floor((ds/(1000*60))%60);
+        const sec = Math.floor((ds/1000)%60);
+        document.getElementById('countdownTimer').innerHTML =
+          `Yugadi Countdown: <b>${days}</b> days <b>${hours}</b>h : <b>${min}</b>m : <b>${sec}</b>s`;
+        if(ds>0)setTimeout(upd,800);
+        else document.getElementById('countdownTimer').innerHTML = "Yugadi is here! Hosa varsha habba! 🎊🥳";
+      } upd();
+    }
+    // Show main content (after login)
+    function showMain() {
+      let name = document.getElementById('yourName').value.trim();
+      document.getElementById('loginBox').style.display = 'none';
+      document.getElementById('mainContent').style.display = 'flex';
+      startCountdown(); makeHearts();
+      launchConfetti();
+    }
+    // Confetti
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti');
+      const ctx = canvas.getContext('2d');
+      let width = window.innerWidth, height = window.innerHeight;
+      canvas.width = width; canvas.height = height;
+      const confs = Array.from({length:66}).map(()=>({
+        x: Math.random()*width, y: -10-Math.random()*height*0.6,
+        r: 4+Math.random()*7, c:`hsl(${Math.random()*360},97%,${74+Math.random()*20}% )`,
+        d: 1+Math.random()*1.25, t: Math.random()*360
+      }));
+      function draw() {
+        ctx.clearRect(0,0,width,height);
+        confs.forEach(cf=>{
+          ctx.beginPath();
+          ctx.arc(cf.x,cf.y,cf.r,0,2*Math.PI);
+          ctx.fillStyle=cf.c;
+          ctx.fill();
+        });
+      }
+      function update() {
+        confs.forEach(cf=>{
+          cf.y+=cf.d; cf.x+=Math.sin(cf.t/12)*2;
+          cf.t+=Math.random();
+          if(cf.y>height+12){ cf.y=-10; cf.x=Math.random()*width;}
+        });
+      }
+      let anim;
+      function frame(){
+        update(); draw(); anim=requestAnimationFrame(frame);
+      }
+      frame();
+      setTimeout(()=>cancelAnimationFrame(anim), 5200);
+      setTimeout(()=>{ctx.clearRect(0,0,width,height)}, 5250);
+    }
+  </script>
+  <!-- PWA Service Worker -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').then(()=>{/* ok */});
+    }
+  </script>
+</body>
+</html>

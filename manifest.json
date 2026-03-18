@@ -1,0 +1,13 @@
+{
+  "name": "Ugadi Love for Akshi",
+  "short_name": " Akshi",
+  "description": "A magical, romantic Ugadi PWA app for Akshi with real festive art, heart animation and a love letter!",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "start_url": ".",
+  "background_color": "#fff3e8",
+  "display": "standalone",
+  "theme_color": "#ffefba"
+}
